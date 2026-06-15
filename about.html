@@ -4,24 +4,32 @@
   <meta charset="UTF-8">
   <title>About LondrCoin</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700;800&display=swap"
+    rel="stylesheet">
   <style>
     body {
       margin: 0;
-      padding: 0;
-      height: 100vh;
-      background: linear-gradient(135deg, #4568dc, #b06ab3);
+      padding: 20px;
+      min-height: 100vh;
+      background: linear-gradient(135deg, #6C5CE7 0%, #8E7BFF 45%, #FF7A9A 100%);
       display: flex;
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      font-family: 'Arial', sans-serif;
+      font-family: "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
       color: white;
       text-align: center;
-      padding: 20px;
+      line-height: 1.65;
     }
     h1 {
-      font-size: 2.5em;
+      font-family: "Fredoka", "Nunito", sans-serif;
+      font-weight: 600;
+      font-size: 2.6em;
       margin-bottom: 10px;
+      letter-spacing: -0.01em;
     }
     p {
       font-size: 1.2em;
@@ -31,16 +39,19 @@
     .button {
       display: inline-block;
       margin: 10px;
-      padding: 12px 24px;
+      padding: 14px 28px;
       font-size: 1em;
-      color: white;
-      background-color: #28a745;
+      font-weight: 700;
+      color: #221A3D;
+      background-color: #FFC85C;
       text-decoration: none;
-      border-radius: 8px;
-      transition: background-color 0.3s ease;
+      border-radius: 14px;
+      box-shadow: 0 8px 22px rgba(0, 0, 0, 0.18);
+      transition: transform 0.2s ease, background-color 0.2s ease;
     }
     .button:hover {
-      background-color: #1c7430;
+      background-color: #FFD884;
+      transform: translateY(-3px);
     }
   </style>
 </head>
